@@ -525,3 +525,8 @@ st.sidebar.markdown("""
 
 st.sidebar.divider()
 st.sidebar.caption("© 2026 TSLA Professional Analytics Dashboard | Powered by Streamlit + Plotly")
+
+
+this is my private host code http://localhost:8501/
+if you run this command gto file cmd and type( streamlit run app.py)
+
